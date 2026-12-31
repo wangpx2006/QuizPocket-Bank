@@ -1,0 +1,317 @@
+{
+  "edition": "原创示例 1.0",
+  "questions": [
+    {
+      "id": "demo-1",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 1,
+      "chapterTitle": "描述统计",
+      "type": "A",
+      "stem": "2、4、9 的算术平均数是多少？",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "B",
+      "explanation": "三数之和为 15，除以 3 得 5。",
+      "mechanism": "算术平均数等于总和除以个数。",
+      "pitfall": "4 是这组数的中位数。",
+      "tags": [
+        "集中趋势"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-2",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 1,
+      "chapterTitle": "描述统计",
+      "type": "A",
+      "stem": "8、1、5、3 的中位数是多少？",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "4",
+        "D": "4.25"
+      },
+      "answer": "C",
+      "explanation": "排序后为 1、3、5、8，中间两数的平均值为 4。",
+      "mechanism": "偶数个观测值取排序后中间两项的平均数。",
+      "pitfall": "不能直接用原序列的中间两项。",
+      "tags": [
+        "集中趋势"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-3",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 1,
+      "chapterTitle": "描述统计",
+      "type": "A",
+      "stem": "2、5、5、8、10 的众数是多少？",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "8",
+        "D": "10"
+      },
+      "answer": "A",
+      "explanation": "5 出现两次，其余数字各出现一次。",
+      "mechanism": "出现次数最多的值是众数。",
+      "pitfall": "最大值和众数可以不同。",
+      "tags": [
+        "集中趋势"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-4",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 1,
+      "chapterTitle": "描述统计",
+      "type": "A",
+      "stem": "12、15、9、20 的极差是多少？",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "11"
+      },
+      "answer": "D",
+      "explanation": "20 减 9 得 11。",
+      "mechanism": "极差等于最大值减最小值。",
+      "pitfall": "先找两端值，不能按录入顺序相减。",
+      "tags": [
+        "离散程度"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-5",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 2,
+      "chapterTitle": "百分数",
+      "type": "A",
+      "stem": "40 人中有 12 人骑车，骑车人数占多少？",
+      "options": {
+        "A": "12%",
+        "B": "25%",
+        "C": "30%",
+        "D": "40%"
+      },
+      "answer": "C",
+      "explanation": "12 ÷ 40 = 0.3，即 30%。",
+      "mechanism": "部分占比以总人数为分母。",
+      "pitfall": "不要用未骑车人数作分母。",
+      "tags": [
+        "部分与整体"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-6",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 2,
+      "chapterTitle": "百分数",
+      "type": "A",
+      "stem": "人数从 50 增至 60，增长率为多少？",
+      "options": {
+        "A": "10%",
+        "B": "20%",
+        "C": "50%",
+        "D": "120%"
+      },
+      "answer": "B",
+      "explanation": "增加 10 人，10 ÷ 50 = 20%。",
+      "mechanism": "增长率以原值为基数。",
+      "pitfall": "120% 是新值与原值之比。",
+      "tags": [
+        "增长率"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-7",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 2,
+      "chapterTitle": "百分数",
+      "type": "A",
+      "stem": "合格率由 80% 升至 86%，上升多少个百分点？",
+      "options": {
+        "A": "6",
+        "B": "7.5",
+        "C": "8",
+        "D": "14"
+      },
+      "answer": "A",
+      "explanation": "86 减 80 得 6。",
+      "mechanism": "百分点表示两个百分数的差。",
+      "pitfall": "7.5% 是相对增长率。",
+      "tags": [
+        "百分点"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-8",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 2,
+      "chapterTitle": "百分数",
+      "type": "A",
+      "stem": "200 件商品中有 5% 需要返工，返工多少件？",
+      "options": {
+        "A": "5",
+        "B": "20",
+        "C": "40",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "200 × 0.05 = 10。",
+      "mechanism": "总量乘以比例得到部分量。",
+      "pitfall": "5% 应转换为 0.05。",
+      "tags": [
+        "部分与整体"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-9",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 3,
+      "chapterTitle": "单位换算",
+      "type": "A",
+      "stem": "0.75 升等于多少毫升？",
+      "options": {
+        "A": "75",
+        "B": "750",
+        "C": "7500",
+        "D": "0.75"
+      },
+      "answer": "B",
+      "explanation": "0.75 × 1000 = 750。",
+      "mechanism": "1 升等于 1000 毫升。",
+      "pitfall": "大单位换小单位，数值变大。",
+      "tags": [
+        "体积"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-10",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 3,
+      "chapterTitle": "单位换算",
+      "type": "A",
+      "stem": "2 小时 15 分钟等于多少分钟？",
+      "options": {
+        "A": "125",
+        "B": "150",
+        "C": "135",
+        "D": "215"
+      },
+      "answer": "C",
+      "explanation": "2 × 60 + 15 = 135。",
+      "mechanism": "1 小时等于 60 分钟。",
+      "pitfall": "时间换算采用六十进制。",
+      "tags": [
+        "时间"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-11",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 3,
+      "chapterTitle": "单位换算",
+      "type": "A",
+      "stem": "3 平方米等于多少平方厘米？",
+      "options": {
+        "A": "300",
+        "B": "3000",
+        "C": "30",
+        "D": "30000"
+      },
+      "answer": "D",
+      "explanation": "3 × 100 × 100 = 30000。",
+      "mechanism": "面积换算要用长度换算系数的平方。",
+      "pitfall": "只乘 100 是长度换算。",
+      "tags": [
+        "面积"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    },
+    {
+      "id": "demo-12",
+      "version": 1,
+      "subject": "数据与计算",
+      "chapter": 3,
+      "chapterTitle": "单位换算",
+      "type": "A",
+      "stem": "1500 克等于多少千克？",
+      "options": {
+        "A": "1.5",
+        "B": "15",
+        "C": "150",
+        "D": "0.15"
+      },
+      "answer": "A",
+      "explanation": "1500 ÷ 1000 = 1.5。",
+      "mechanism": "1 千克等于 1000 克。",
+      "pitfall": "小单位换大单位时要除以进率。",
+      "tags": [
+        "质量"
+      ],
+      "status": "active",
+      "reviewed": true,
+      "distribution": "approved",
+      "permissionRef": "QP-DEMO-01"
+    }
+  ]
+}
